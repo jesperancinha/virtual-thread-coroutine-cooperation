@@ -1,6 +1,6 @@
 [versions]
 spring-boot = "3.5.7"
-kotlin = "2.3.0"
+kotlin = "2.5.0"
 
 [plugins]
 kotlin-spring = { id = "org.jetbrains.kotlin.plugin.spring", version.ref = "kotlin" }
@@ -11,8 +11,8 @@ spring-dependency-management = { id = "io.spring.dependency-management", version
 
 [libraries]
 kotest-assertions-core-jvm = { group = "io.kotest", name = "kotest-assertions-core-jvm", version = "6.3.0" }
-kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version = "1.10.2" }
-kotlinx-coroutines-reactor = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-reactor", version = "1.10.2" }
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version = "1.11.0" }
+kotlinx-coroutines-reactor = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-reactor", version = "1.11.0" }
 junit-bom = { group = "org.junit", name = "junit-bom", version = "6.0.2" }
 r2dbc-postgresql = { group = "org.postgresql", name = "r2dbc-postgresql", version = "1.1.1.RELEASE" }
 testcontainersBom = { group = "org.testcontainers", name = "testcontainers-bom", version = "2.0.5" }
